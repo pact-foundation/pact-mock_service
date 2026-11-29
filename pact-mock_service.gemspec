@@ -36,7 +36,7 @@ Gem::Specification.new do |gem|
   gem.add_runtime_dependency 'cgi'
   gem.add_development_dependency 'rack-test', '>= 0.7', '< 3.0'
   gem.add_development_dependency 'rake', '~> 13.0', '>= 13.0.1'
-  gem.add_development_dependency 'webmock', '~> 3.4'
+  gem.add_development_dependency 'webmock', '~> 4.0'
   gem.add_development_dependency 'pry'
   gem.add_development_dependency 'fakefs', '~> 3.0'
   gem.add_development_dependency 'irb'
